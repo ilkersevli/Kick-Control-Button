@@ -2,7 +2,8 @@
 
 A Manifest V3 browser extension that adds `-5s` and `+5s` seek buttons to the Kick (`kick.com`) video player[cite: 4, 5].
 
-<img width="1167" height="77" alt="image" src="https://github.com/user-attachments/assets/6104d0ac-9994-4b55-98cf-db0a5330fd25" />
+<img width="1190" height="80" alt="image" src="https://github.com/user-attachments/assets/7dcaa9f9-f714-410e-8d56-68a6d981c88f" />
+
 
 
 ## How It Works
